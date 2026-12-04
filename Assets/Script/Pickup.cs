@@ -8,12 +8,22 @@ public class Pickup : MonoBehaviour
     bool isHolding = false;
 
     [SerializeField]
-    float throwForce = 600f;
+    float throwForce = 2f;
     [SerializeField]
     float maxDistance = 3f;
     float distance;
     [SerializeField]
     float holdDistance = 2f;
+
+    public AudioClip explosion;
+
+    void OnCollisionEnter(Collision collision)
+    {
+        foreach (ContactPoint index in collision.contacts)
+        {
+            AudioSource.PlayClipAtPoint(explosion, index.point);
+        }
+    }
 
     TempParent tempParent;
     Rigidbody rb;
@@ -96,3 +106,4 @@ public class Pickup : MonoBehaviour
         }
     }
 }
+
