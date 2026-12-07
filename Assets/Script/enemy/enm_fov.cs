@@ -29,6 +29,7 @@ public class enm_fov : MonoBehaviour
     }
     void FindVisibleTargets()
     {
+        visibleTargets.Clear();
         Collider[] targetsInViewRadius = Physics.OverlapSphere(
             transform.position, viewRad, targetMask
         );
