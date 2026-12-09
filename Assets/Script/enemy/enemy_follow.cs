@@ -1,18 +1,31 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.AI;
 
 public class enemy_follow : MonoBehaviour
 {
-    // Start is called before the first frame update
+
+    enm_fov fov;
+    NavMeshAgent agent;
     void Start()
     {
-        
+        fov = GetComponent<enm_fov>();
+        agent = GetComponent<NavMeshAgent>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+        if (fov.visibleTargets.Count > 0)
+        {
+            Transform target = fov.visibleTargets[0];
+
+            agent.isStopped = false;
+            agent.SetDestination(target.position);
+        }
+        else
+        {
+            agent.isStopped = true;
+        }
     }
 }
