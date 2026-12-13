@@ -16,12 +16,17 @@ public class enemy_follow : MonoBehaviour
 
     void Update()
     {
+        Debug.Log("Visible targets: " + fov.visibleTargets.Count);
+
         if (fov.visibleTargets.Count > 0)
         {
             Transform target = fov.visibleTargets[0];
 
             agent.isStopped = false;
-            agent.SetDestination(target.position);
+
+            bool result = agent.SetDestination(target.position);
+
+            Debug.Log("Chasing player: " + result);
         }
         else
         {

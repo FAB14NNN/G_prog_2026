@@ -963,7 +963,7 @@ GameObject:
   - component: {fileID: 963194228}
   - component: {fileID: 963194227}
   - component: {fileID: 963194226}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -1314,7 +1314,7 @@ GameObject:
   - component: {fileID: 1272688820}
   - component: {fileID: 1272688819}
   - component: {fileID: 1272688818}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -1467,7 +1467,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1284039116}
   - component: {fileID: 1284039117}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TempParent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1878,8 +1878,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73f042a0b82344e4c8dffb5816960acc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  viewRad: 3.02
-  Viewang: 72
+  viewRad: 10
+  Viewang: 120
   targetMask:
     serializedVersion: 2
     m_Bits: 64
